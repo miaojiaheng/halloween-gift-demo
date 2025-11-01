@@ -1,0 +1,155 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft YaHei", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fef7fb 0%, #f5e6d3 100%); /* 节日渐变背景 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 背景装饰图标 */
+.bg-decoration {
+  position: absolute;
+  font-size: 80px;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.left {
+  top: 20px;
+  left: 20px;
+  color: #ff6b35;
+}
+
+.right {
+  bottom: 20px;
+  right: 20px;
+  color: #8a5a44;
+}
+
+/* 礼物按钮样式 */
+.gift-btn {
+  padding: 25px 50px;
+  font-size: 22px;
+  background: linear-gradient(90deg, #ff6b35 0%, #e84a27 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.4);
+  transition: all 0.4s ease;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.gift-btn i {
+  font-size: 28px;
+}
+
+.gift-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 32px rgba(255, 107, 53, 0.6);
+  letter-spacing: 1px;
+}
+
+/* 礼物内容样式 */
+.gift-content {
+  z-index: 1;
+  width: 90%;
+  max-width: 500px;
+}
+
+.gift-box {
+  background-color: white;
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.gift-box::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: linear-gradient(90deg, #ff6b35, #e84a27, #8a5a44);
+}
+
+.gift-box i {
+  font-size: 60px;
+  color: #ff6b35;
+  margin-bottom: 20px;
+}
+
+.gift-box h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.gift-box p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.gift-img img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.share-btn {
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #8a5a44;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 auto;
+}
+
+.share-btn:hover {
+  background-color: #6d4a3a;
+  transform: translateY(-2px);
+}
+
+/* 响应式适配手机 */
+@media (max-width: 768px) {
+  .gift-btn {
+    padding: 20px 40px;
+    font-size: 18px;
+  }
+
+  .gift-box h1 {
+    font-size: 24px;
+  }
+
+  .gift-box p {
+    font-size: 16px;
+  }
+}
